@@ -10,7 +10,7 @@ cosas funcionen después del deploy.
 
 ### Proyectos
 
-- **[Tute](https://github.com/TutteOviedo/portfolio-matias-oviedo)**: agente en producción con RAG y tool use
+- **[Tute](https://github.com/TutteOviedo/portfolio-matias-oviedo)**: agente con RAG y tool use
   hechos a mano sobre AWS Bedrock y Lambda. [Los evals son públicos](https://matiasoviedo.com.ar/evals).
 - **[JobFit](https://github.com/TutteOviedo/job-fit)**: compara una oferta laboral con un perfil y arma un CV a
   medida. FastAPI, Next.js y Claude API con salidas estructuradas.
