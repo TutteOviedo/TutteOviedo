@@ -2,35 +2,32 @@
 
 ## Hola, soy Matías 👋
 
-Application Support Engineer con 6 años de experiencia, en transición
-hacia roles de AI Engineer - agentes, RAG, tool use.
+Desarrollador. Construyo aplicaciones, automatizaciones y agentes de IA con Python, TypeScript y AWS.
+Hoy trabajo en Sebigus. Antes pasé 6 años en soporte y análisis funcional, así que me importa que las
+cosas funcionen después del deploy.
 
-🔗 [matiasoviedo.com.ar](https://matiasoviedo.com.ar)
+🔗 **[matiasoviedo.com.ar](https://matiasoviedo.com.ar)** · 📫 oviedo.matias.d@gmail.com · [LinkedIn](https://linkedin.com/in/oviedo-matias)
 
-### Lo que estoy construyendo
+### Proyectos
 
-- **[Portfolio](https://github.com/TutteOviedo/portfolio-matias-oviedo)** - Next.js en AWS (S3, CloudFront, Lambda), con Tute, mi agente de IA con RAG y tool use.
+- **[Tute](https://github.com/TutteOviedo/portfolio-matias-oviedo)**: agente con RAG y tool use
+  hechos a mano sobre AWS Bedrock y Lambda. [Los evals son públicos](https://matiasoviedo.com.ar/evals).
+- **[JobFit](https://github.com/TutteOviedo/job-fit)**: compara una oferta laboral con un perfil y arma un CV a
+  medida. FastAPI, Next.js y Claude API con salidas estructuradas.
+- **[Predicción de gastos médicos](https://github.com/TutteOviedo/DataScience)**: análisis y modelo con
+  scikit-learn, trabajo final de Data Science en UTN.
 
+### Cómo trabajo con IA
 
-### Lo que construí
-
-
-- **[Cloud Resume Challenge](https://github.com/TutteOviedo/porfolio-matias-oviedo)** - CV digitalizado con arquitectura 100% serverless en AWS.
-- **[JobFit](https://github.com/TutteOviedo/job-fit)** - Sistema que analiza ofertas laborales, compara el perfil del candidato y genera un CV optimizado para ATS — pipeline de 4 pasos con Claude API.
-
+1. Defino el problema y cómo voy a saber que está resuelto.
+2. El agente escribe código; yo reviso el resultado.
+3. Lo pruebo en un ambiente de testing.
+4. Si algo falla, leo el log, corrijo y repito.
 
 ### Stack
 
-**Programación** - `TypeScript` `Python` `JavaScript` `HTML` `CSS`
+**Desarrollo:** `Python` `TypeScript` `JavaScript` `FastAPI` `Next.js` `SQL`
 
-**Bases de datos** - `MySQL` `SQL`
+**IA:** `Claude API` `AWS Bedrock` `RAG` `Tool use` `Evals`
 
-**Cloud & AWS** - `AWS` `Bedrock` `Lambda` `S3` `CloudFront` `API Gateway` `DynamoDB`
-
-**IA & Agentes** - `RAG` `Tool Use` `Prompt Engineering` `LLMs`
-
-**Testing & Herramientas** - `Postman` `API Testing` `Invgate` `Azure DevOps` `Kibana`
-
-**Metodologías** - `Scrum` `Kanban`
-
-📫 oviedo.matias.d@gmail.com · [LinkedIn](https://linkedin.com/in/oviedo-matias)
+**Cloud:** `Lambda` `API Gateway` `DynamoDB` `S3` `CloudFront` `GitHub Actions`
